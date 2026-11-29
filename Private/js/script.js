@@ -1231,38 +1231,6 @@ coachingBottom: "هدفنا أن يتحول فهمك الأفضل للجولف �
        STARTUP LOADER
     ===================================================== */
 
-    let progress = 0;
-
-    const fakeLoader =
-        setInterval(
-            () => {
-
-                progress +=
-                    Math.floor(
-                        Math.random() * 5
-                    ) + 1;
-
-                if (
-                    progress >= 91
-                ) {
-
-                    progress = 91;
-
-                    clearInterval(
-                        fakeLoader
-                    );
-
-                }
-
-                updateLoader(
-                    progress
-                );
-
-            },
-            75
-        );
-
-
     function updateLoader(value) {
 
         if (loaderBar) {
@@ -1281,82 +1249,16 @@ coachingBottom: "هدفنا أن يتحول فهمك الأفضل للجولف �
 
     }
 
+    updateLoader(100);
+    requestAnimationFrame(() => {
+        body.classList.add("page-ready");
 
-    window.addEventListener(
-        "load",
-        () => {
-
-            clearInterval(
-                fakeLoader
-            );
-
-            let finalProgress =
-                progress;
-
-            const finish =
-                setInterval(
-                    () => {
-
-                        finalProgress += 2;
-
-                        if (
-                            finalProgress >= 100
-                        ) {
-
-                            finalProgress = 100;
-
-                            updateLoader(
-                                finalProgress
-                            );
-
-                            clearInterval(
-                                finish
-                            );
-
-                            setTimeout(
-                                () => {
-
-                                    body.classList.add(
-                                        "page-ready"
-                                    );
-
-                                    setTimeout(
-                                        () => {
-
-                                            if (loader) {
-
-                                                loader.classList.add(
-                                                    "loader-hidden"
-                                                );
-
-                                            }
-
-                                            body.classList.remove(
-                                                "loading"
-                                            );
-
-                                        },
-                                        2300
-                                    );
-
-                                },
-                                450
-                            );
-
-                        } else {
-
-                            updateLoader(
-                                finalProgress
-                            );
-
-                        }
-
-                    },
-                    25
-                );
-
+        if (loader) {
+            loader.classList.add("loader-hidden");
         }
-    );
+
+        body.classList.remove("loading");
+    });
 
 
     /* =====================================================

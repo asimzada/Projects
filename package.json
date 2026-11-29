@@ -1,0 +1,10 @@
+
+{
+  "type": "module",
+  "scripts": {
+    "local:vercel": "node --env-file=.env.local scripts/vercel-dev.js"
+  },
+  "dependencies": {
+    "@vercel/functions": "^3.12.0"
+  }
+}
