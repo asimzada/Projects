@@ -103,7 +103,42 @@ document.addEventListener("DOMContentLoaded", () => {
             seriousPlayersText: "Discover the Yearly Package",
             seriousPlayersButton: "Discover the Yearly Package",
 
-            videoDesc: "A closer look at practical golf, movement, technique and play.",coachingLine1: "Practical",
+
+            packagesEyebrow: "PRIVATE GOLF COACHING",
+            packagesHeading: "Private Golf Coaching Packages – Waqas Albloushi",
+            packagesCredential: "USGTF Professional | Doha, Qatar",
+            packagesIntro: "Choose the package that matches your goals and commitment level.",
+            monthlyOption: "Monthly",
+            yearlyOption: "Yearly",
+            bronzePlan: "BRONZE · STARTER",
+            bronzeName: "Bronze",
+            bronzeTagline: "Starter",
+            silverPlan: "SILVER · PROGRESS",
+            silverName: "Silver",
+            silverTagline: "Progress",
+            goldPlan: "GOLD · PERFORMANCE",
+            goldName: "Gold",
+            goldTagline: "Performance",
+            lessonsMonthly: "private lessons every month",
+            perMonth: "/ month",
+            perYear: "per year",
+            saveUpTo: "Save",
+            bestValue: "★ BEST VALUE",
+            bronzeDescription: "Perfect for beginners or players with limited time who want to build solid fundamentals and confidence.",
+            silverDescription: "The ideal balance for consistent improvement and steady score reduction.",
+            goldDescription: "Maximum progress with the lowest cost per lesson. Recommended for serious players who want the fastest results.",
+            featureSwing: "Full swing, short game, putting, chipping & bunker play",
+            featureTailored: "Coaching tailored to your level and goals",
+            featureSchedule: "Flexible scheduling via WhatsApp",
+            featureChanges: "Easy date and time changes",
+            featureGuidance: "Personalized practice guidance",
+            chooseBronze: "Choose Bronze",
+            chooseSilver: "Choose Silver",
+            chooseGold: "Choose Gold",
+            limitedSpots: "Limited spots are available each month to maintain coaching quality.",
+            assessmentPrompt: "Reply Bronze, Silver, or Gold, or message to book a free assessment.",
+            freeAssessment: "Book a Free Assessment",
+                        videoDesc: "A closer look at practical golf, movement, technique and play.",coachingLine1: "Practical",
 coachingLine2: "coaching.",
 coachingIntro: "Sessions start with understanding where you are and what you want to achieve. Coaching is tailored for beginners, intermediate and advanced players.",
 
@@ -209,7 +244,42 @@ coachingBottom: "The goal is to turn better golf understanding into confident de
             seriousPlayersText: "اكتشف باقة التدريب السنوية",
             seriousPlayersButton: "اكتشف الباقة السنوية",
 
-            videoDesc: "نظرة أعمق على الجولف العملي، الحركة، الأسلوب واللعب.",coachingLine1: "تدريب",
+
+            packagesEyebrow: "باقات التدريب الخاص",
+            packagesHeading: "باقات التدريب الخاص في الجولف – وقاص البلوشي",
+            packagesCredential: "مدرب محترف معتمد من USGTF | الدوحة، قطر",
+            packagesIntro: "اختر الباقة التي تناسب أهدافك ومستوى التزامك.",
+            monthlyOption: "شهرياً",
+            yearlyOption: "سنوياً",
+            bronzePlan: "برونز · للمبتدئين",
+            bronzeName: "برونز",
+            bronzeTagline: "للمبتدئين",
+            silverPlan: "فضة · للتقدم",
+            silverName: "فضة",
+            silverTagline: "للتقدم",
+            goldPlan: "ذهب · للأداء",
+            goldName: "ذهب",
+            goldTagline: "للأداء",
+            lessonsMonthly: "حصص خاصة كل شهر",
+            perMonth: "/ شهرياً",
+            perYear: "سنوياً",
+            saveUpTo: "وفّر",
+            bestValue: "★ أفضل قيمة",
+            bronzeDescription: "مثالية للمبتدئين أو اللاعبين الذين لديهم وقت محدود ويريدون بناء الأساسيات والثقة.",
+            silverDescription: "التوازن المثالي للتحسن المستمر وتقليل النتائج بشكل ثابت.",
+            goldDescription: "أقصى تقدم بأقل تكلفة للحصة. موصى بها للاعبين الجادين الذين يريدون أسرع النتائج.",
+            featureSwing: "تدريب كامل على الضربة الطويلة، اللعب القصير، التهديف، التشيب، واللعب من الرمال",
+            featureTailored: "تدريب مصمم حسب مستواك وأهدافك",
+            featureSchedule: "جدولة مرنة عبر واتساب",
+            featureChanges: "سهولة تغيير المواعيد",
+            featureGuidance: "توجيهات تدريبية شخصية",
+            chooseBronze: "اختر برونز",
+            chooseSilver: "اختر فضة",
+            chooseGold: "اختر ذهب",
+            limitedSpots: "الأماكن محدودة كل شهر للحفاظ على جودة التدريب.",
+            assessmentPrompt: "ردّ بـ برونز أو فضة أو ذهب، أو راسلني لحجز تقييم مجاني.",
+            freeAssessment: "احجز تقييماً مجانياً",
+                        videoDesc: "نظرة أعمق على الجولف العملي، الحركة، الأسلوب واللعب.",coachingLine1: "تدريب",
 coachingLine2: "عملي يصنع الفرق.",
 coachingIntro: "نبدأ بفهم مستواك وما تطمح إلى تحقيقه، ثم نصمم التدريب ليناسب المبتدئين والمتوسطين والمتقدمين.",
 
@@ -2468,80 +2538,6 @@ coachingBottom: "هدفنا أن يتحول فهمك الأفضل للجولف �
 
 
     /* =====================================================
-       YEARLY PACKAGE DIALOG
-    ===================================================== */
-
-    const yearlyPackageDialog =
-        document.getElementById(
-            "yearly-package-dialog"
-        );
-
-    const yearlyPackageOpen =
-        document.getElementById(
-            "yearly-package-open"
-        );
-
-    const yearlyPackageClose =
-        document.getElementById(
-            "yearly-package-close"
-        );
-
-
-    yearlyPackageOpen?.addEventListener(
-        "click",
-        () => {
-
-            if (
-                yearlyPackageDialog instanceof
-                HTMLDialogElement &&
-                !yearlyPackageDialog.open
-            ) {
-
-                yearlyPackageDialog.showModal();
-
-            }
-
-        }
-    );
-
-
-    yearlyPackageClose?.addEventListener(
-        "click",
-        () => {
-
-            if (
-                yearlyPackageDialog instanceof
-                HTMLDialogElement
-            ) {
-
-                yearlyPackageDialog.close();
-
-            }
-
-        }
-    );
-
-
-    yearlyPackageDialog?.addEventListener(
-        "click",
-        event => {
-
-            if (
-                event.target ===
-                    yearlyPackageDialog &&
-                yearlyPackageDialog instanceof
-                    HTMLDialogElement
-            ) {
-
-                yearlyPackageDialog.close();
-
-            }
-
-        }
-    );
-
-
-    /* =====================================================
        SMOOTH SCROLL
     ===================================================== */
 
@@ -3755,300 +3751,108 @@ coachingBottom: "هدفنا أن يتحول فهمك الأفضل للجولف �
 
 
     /* =====================================================
-       MONTHLY PACKAGE CURRENCY SWITCH
-       USD / QAR
+       COACHING PACKAGE BILLING + CURRENCY SWITCHES
     ===================================================== */
+    const QAR_PER_USD = 3.64;
+    let activeBilling = "monthly";
+    let activeCurrency = "usd";
 
-    const MONTHLY_USD_TO_QAR =
-        3.64;
+    const billingButtons = document.querySelectorAll("[data-billing]");
+    const currencyButtons = document.querySelectorAll(".packages-controls [data-currency]");
+    const packageCards = document.querySelectorAll(".package-card");
 
+    const formatPackagePrice = (qarAmount, currency) => {
+        if (currency === "usd") {
+            return `$${(qarAmount / QAR_PER_USD).toLocaleString("en-US", {
+                minimumFractionDigits: 2,
+                maximumFractionDigits: 2
+            })}`;
+        }
+        return `QAR ${Number(qarAmount).toLocaleString("en-US")}`;
+    };
 
-    const monthlyCurrencyButtons =
-        document.querySelectorAll(
-            ".plan-card .currency-btn"
-        );
+    const updatePackagePrices = () => {
+        packageCards.forEach(card => {
+            const amount = card.querySelector(".package-amount");
+            const period = card.querySelector(".package-period");
+            const saving = card.querySelector(".package-saving");
+            if (!amount) return;
 
+            const qarAmount = Number(amount.dataset[`${activeBilling}Qar`]);
+            amount.style.opacity = "0";
+            amount.style.transform = "translateY(6px)";
 
-    const monthlyPrice =
-        document.querySelector(
-            ".plan-card .currency-price"
-        );
-
-
-    if (
-        monthlyCurrencyButtons.length &&
-        monthlyPrice
-    ) {
-
-        monthlyCurrencyButtons.forEach(
-            button => {
-
-                button.addEventListener(
-                    "click",
-                    function () {
-
-                        const currency =
-                            this.dataset.currency;
-
-
-                        monthlyCurrencyButtons.forEach(
-                            btn => {
-
-                                btn.classList.remove(
-                                    "active"
-                                );
-
-                            }
-                        );
-
-
-                        this.classList.add(
-                            "active"
-                        );
-
-
-                        monthlyPrice.style.opacity =
-                            "0";
-
-                        monthlyPrice.style.transform =
-                            "translateY(6px)";
-
-
-                        setTimeout(
-                            () => {
-
-                                const usdAmount =
-                                    Number(
-                                        monthlyPrice.dataset.usd
-                                            .replace(
-                                                /[^0-9.]/g,
-                                                ""
-                                            )
-                                    );
-
-
-                                const qarAmount =
-                                    Math.round(
-                                        usdAmount *
-                                        MONTHLY_USD_TO_QAR
-                                    );
-
-
-                                if (
-                                    currency ===
-                                    "usd"
-                                ) {
-
-                                    monthlyPrice.textContent =
-                                        monthlyPrice.dataset.usd;
-
-                                } else {
-
-                                    monthlyPrice.textContent =
-                                        `QAR ${qarAmount.toLocaleString("en-US")}`;
-
-                                }
-
-
-                                requestAnimationFrame(
-                                    () => {
-
-                                        monthlyPrice.style.opacity =
-                                            "1";
-
-                                        monthlyPrice.style.transform =
-                                            "translateY(0)";
-
-                                    }
-                                );
-
-                            },
-                            180
-                        );
-
+            window.setTimeout(() => {
+                amount.textContent = formatPackagePrice(qarAmount, activeCurrency);
+                if (period) {
+                    const key = activeBilling === "yearly" ? "perYear" : "perMonth";
+                    const lang = document.documentElement.lang === "ar" ? "ar" : "en";
+                    period.textContent = translations[lang][key] === "perYear"
+                        ? "per year"
+                        : translations[lang][key] === "سنوياً"
+                            ? "/ سنوياً"
+                            : translations[lang][key] === "/ شهرياً"
+                                ? "/ شهرياً"
+                                : "/ month";
+                    if (activeBilling === "yearly") {
+                        period.textContent = lang === "ar" ? "/ السنة" : "/ year";
                     }
-                );
-
-            }
-        );
-
-    }
-
-
-    /* =====================================================
-       YEARLY PACKAGE CURRENCY SWITCH
-       USD / QAR
-    ===================================================== */
-
-    const YEARLY_USD_TO_QAR =
-        3.64;
-
-
-    const yearlyCurrencyButtons =
-        document.querySelectorAll(
-            ".yearly-currency-btn"
-        );
-
-
-    const yearlyPrice =
-        document.getElementById(
-            "yearly-main-price"
-        );
-
-
-    const yearlyPriceLabel =
-        document.querySelector(
-            ".yearly-price-label span"
-        );
-
-
-    const yearlyPerYear =
-        document.querySelector(
-            ".yearly-price-main > span:last-child"
-        );
-
-
-    if (
-        yearlyCurrencyButtons.length &&
-        yearlyPrice
-    ) {
-
-        yearlyCurrencyButtons.forEach(
-            button => {
-
-                button.addEventListener(
-                    "click",
-                    function () {
-
-                        const currency =
-                            this.dataset.yearlyCurrency;
-
-
-                        yearlyCurrencyButtons.forEach(
-                            btn => {
-
-                                btn.classList.remove(
-                                    "active"
-                                );
-
-                            }
-                        );
-
-
-                        this.classList.add(
-                            "active"
-                        );
-
-
-                        yearlyPrice.style.opacity =
-                            "0";
-
-                        yearlyPrice.style.transform =
-                            "translateY(8px)";
-
-
-                        setTimeout(
-                            () => {
-
-                                const usdAmount =
-                                    Number(
-                                        yearlyPrice.dataset.usd
-                                    );
-
-
-                                const qarAmount =
-                                    Math.round(
-                                        usdAmount *
-                                        YEARLY_USD_TO_QAR
-                                    );
-
-
-                                if (
-                                    currency ===
-                                    "usd"
-                                ) {
-
-                                    yearlyPrice.textContent =
-                                        `$${usdAmount.toLocaleString("en-US")}`;
-
-
-                                    if (
-                                        yearlyPriceLabel
-                                    ) {
-
-                                        yearlyPriceLabel.textContent =
-                                            "USD";
-
-                                    }
-
-
-                                    if (
-                                        yearlyPerYear
-                                    ) {
-
-                                        yearlyPerYear.textContent =
-                                            "/ YEAR";
-
-                                    }
-
-                                }
-
-
-                                if (
-                                    currency ===
-                                    "qar"
-                                ) {
-
-                                    yearlyPrice.textContent =
-                                        `QAR ${qarAmount.toLocaleString("en-US")}`;
-
-
-                                    if (
-                                        yearlyPriceLabel
-                                    ) {
-
-                                        yearlyPriceLabel.textContent =
-                                            "QAR";
-
-                                    }
-
-
-                                    if (
-                                        yearlyPerYear
-                                    ) {
-
-                                        yearlyPerYear.textContent =
-                                            "/ YEAR";
-
-                                    }
-
-                                }
-
-
-                                requestAnimationFrame(
-                                    () => {
-
-                                        yearlyPrice.style.opacity =
-                                            "1";
-
-                                        yearlyPrice.style.transform =
-                                            "translateY(0)";
-
-                                    }
-                                );
-
-                            },
-                            180
-                        );
-
-                    }
-                );
-
-            }
-        );
-
-    }
-
+                }
+
+                if (saving) {
+                    const savingQar = Number(saving.dataset.savingQar);
+                    saving.style.display = activeBilling === "yearly" ? "block" : "none";
+                    const savingAmount = saving.querySelector("strong");
+                    if (savingAmount) savingAmount.textContent = formatPackagePrice(savingQar, activeCurrency);
+                }
+
+                requestAnimationFrame(() => {
+                    amount.style.opacity = "1";
+                    amount.style.transform = "translateY(0)";
+                });
+            }, 120);
+        });
+    };
+
+    billingButtons.forEach(button => {
+        button.addEventListener("click", () => {
+            activeBilling = button.dataset.billing;
+            billingButtons.forEach(item => {
+                const active = item === button;
+                item.classList.toggle("active", active);
+                item.setAttribute("aria-pressed", String(active));
+            });
+            updatePackagePrices();
+        });
+    });
+
+    currencyButtons.forEach(button => {
+        button.addEventListener("click", () => {
+            activeCurrency = button.dataset.currency;
+            currencyButtons.forEach(item => {
+                const active = item === button;
+                item.classList.toggle("active", active);
+                item.setAttribute("aria-pressed", String(active));
+            });
+            updatePackagePrices();
+        });
+    });
+
+    document.querySelectorAll(".package-book").forEach(link => {
+        link.addEventListener("click", () => {
+            const packageName = link.dataset.package || "Golf";
+            const lang = document.documentElement.lang === "ar" ? "ar" : "en";
+            const billing = activeBilling === "yearly"
+                ? (lang === "ar" ? "الباقة السنوية" : "yearly package")
+                : (lang === "ar" ? "الباقة الشهرية" : "monthly package");
+            const message = lang === "ar"
+                ? `مرحباً وقاص، أود الاشتراك في باقة ${packageName === "Bronze" ? "برونز" : packageName === "Silver" ? "فضة" : "ذهب"} (${billing}).`
+                : `Hello Waqas, I am interested in the ${packageName} ${billing}.`;
+            link.href = `https://wa.me/${SETTINGS.whatsapp}?text=${encodeURIComponent(message)}`;
+        });
+    });
+
+    updatePackagePrices();
 
     /* =====================================================
        RESIZE
